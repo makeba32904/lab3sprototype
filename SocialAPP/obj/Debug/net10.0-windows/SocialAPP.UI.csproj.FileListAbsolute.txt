@@ -1,0 +1,17 @@
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\SocialAPP.UI.exe
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\SocialAPP.UI.deps.json
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\SocialAPP.UI.runtimeconfig.json
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\SocialAPP.UI.dll
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\SocialAPP.UI.pdb
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.Form1.resources
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.csproj.GenerateResource.cache
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.AssemblyInfoInputs.cache
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.AssemblyInfo.cs
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.csproj.CoreCompileInputs.cache
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.dll
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\refint\SocialAPP.UI.dll
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.pdb
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\SocialAPP.UI.genruntimeconfig.cache
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\obj\Debug\net10.0-windows\ref\SocialAPP.UI.dll
+C:\Users\amka3\source\repos\SocialAPP\SocialAPP\bin\Debug\net10.0-windows\sample.jpg
